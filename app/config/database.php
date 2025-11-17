@@ -4,7 +4,7 @@
     // Hold single PDO instance (singleton style)
     private static ?PDO $connection = null;
 
-    public static function connect(): PDO
+    public static function getConnection(): PDO
     {
         // If already connected, just return it
         if (self::$connection !== null) {
